@@ -1,0 +1,110 @@
+  body {
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  h1 {
+    margin-top: 20px;
+    color: #1e3a8a;
+  }
+
+  .controls {
+    margin: 20px;
+  }
+  input, select {
+     padding: 12px;
+     width: 230px;
+     margin: 8px;
+     border-radius: 10px;
+     border: 1px solid #cbd5e1;
+     transition: 0.3s;
+     font-size: 15px;
+  }
+  #countries-table {
+    width: 85%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  #countries-table th{
+    background: #2563eb;
+    color: white;
+    padding: 18px;
+    font-size: 18px;
+  }
+  #countries-table td{
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+  }
+  #countries-table tr:hover{
+    background: #f1f5ff;
+    transform: scale(1);
+    transition: 0.2s;
+  }
+  #countries-table img {
+    width: 80px;
+    height: 60px;
+  }
+  .region-btn{
+  padding: 10px 18px;
+  width: 120px;
+  height: 40px;
+  border: none;
+  background: linear-gradient(180deg, lightblue, blue);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.region-btn:hover{
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  transform: translateY(-4px) scale(1.2);
+}
+  .popup {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 30%;
+  text-align: center;
+}
+#countries-table tr{
+  cursor: pointer;
+}
+.close-btn {
+  float: right;
+  font-size: 25px;
+}
+.close-btn:hover{
+  cursor: pointer;
+  color: red;
+}
+.blur-bg >*:not(.popup) {
+  filter: blur(5px);
+}

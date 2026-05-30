@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Countries Explorer</title>
+  <link rel="stylesheet" href="Countries.css">
+  <link rel="icon" href="countrylogo.jpg">
+</head>
+<body>
+  <h1>Countries Explorer</h1>
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search country...">
+    <select id="regionFilter">
+      <option value="all">All Regions</option>
+      <option value="Africa">Africa</option>
+      <option value="Americas">Americas</option>
+      <option value="Asia">Asia</option>
+      <option value="Europe">Europe</option>
+      <option value="Oceania">Oceania</option>
+    </select>
+  </div>
+  <table id="countries-table">
+    <thead>
+      <tr>
+        <th>Serial Number</th>
+        <th>Name</th>
+        <th>Capital</th>
+        <th>Flag</th>
+        <th>Currency</th>
+        <th>Region</th>
+      </tr>
+    </thead>
+    <tbody id="table"></tbody>
+  </table>
+  <div id="overlay"></div>
+  <div id="popup">
+  </div>
+  <script src="Countries.js"></script>
+</body>
+</html>
